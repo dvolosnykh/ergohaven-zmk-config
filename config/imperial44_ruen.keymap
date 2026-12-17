@@ -430,28 +430,28 @@
         q1: q1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(Q) &kp N1 &kp SQT &kp N2 &kp N0 &kp N2 &kp N6>;
+            bindings = <&kp LS(Q) &kp N1 &kp SQT &kp N2 &kp N0 &kp N2 &kp N7>;
             label = "Q1";
         };
 
         q2: q2 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(Q) &kp N2 &kp SQT &kp N2 &kp N0 &kp N2 &kp N6>;
+            bindings = <&kp LS(Q) &kp N2 &kp SQT &kp N2 &kp N0 &kp N2 &kp N7>;
             label = "Q2";
         };
 
         q3: q3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(Q) &kp N3 &kp SQT &kp N2 &kp N0 &kp N2 &kp N6>;
+            bindings = <&kp LS(Q) &kp N3 &kp SQT &kp N2 &kp N0 &kp N2 &kp N7>;
             label = "Q3";
         };
 
         q4: q4 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(Q) &kp N4 &kp SQT &kp N2 &kp N0 &kp N2 &kp N6>;
+            bindings = <&kp LS(Q) &kp N4 &kp SQT &kp N2 &kp N0 &kp N2 &kp N7>;
             label = "Q4";
         };
 
